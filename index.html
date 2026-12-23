@@ -149,10 +149,10 @@
         </div>
         <div class="flex-1 min-w-0">
           <div class="flex items-center justify-between">
-            <span class="text-[11px] font-extrabold text-sbx-green">Starbucks LBS 離峰推播</span>
+            <span class="text-[11px] font-extrabold text-sbx-green">Starbucks LBS 離峰推播・限時優惠</span>
             <span class="text-[10px] text-gray-400">剛剛</span>
           </div>
-          <p class="text-[12px] font-bold text-sbx-forest mt-0.5 leading-snug">木柵門市現在空位 64%！60 分鐘內進店點大杯享免費升等或糕點 85 折</p>
+          <p class="text-[12px] font-bold text-sbx-forest mt-0.5 leading-snug">木柵門市現在空位充足！60 分鐘內完成大杯消費，享免費升等或指定糕點 85 折（距政大 1.1km・插座座位多）</p>
           <span class="inline-block mt-1 text-[10.5px] font-bold text-sbx-bright">點擊立即前往「星空間雷達」領券 →</span>
         </div>
       </div>
@@ -320,13 +320,10 @@
           <div onclick="switchScreen('radar')" class="cursor-pointer rounded-2xl bg-sbx-tint border border-sbx-green/25 p-4 shadow-xs hover:border-sbx-green transition-all group">
             <div class="flex items-center justify-between mb-1.5">
               <span class="px-2 py-0.5 rounded-full bg-sbx-bright text-white text-[10px] font-bold">星空間雷達 × 離峰通行證</span>
-              <span class="text-[11px] font-bold text-sbx-green flex items-center gap-1">
-                <span class="w-2 h-2 rounded-full bg-sbx-bright pulse-dot"></span>空位 64%
-              </span>
             </div>
             <h3 class="text-[15px] font-extrabold text-sbx-forest leading-snug">找位不撲空！木柵門市現在空位充足</h3>
             <p class="text-[11.5px] text-gray-600 mt-1 leading-relaxed">
-              即時查看插座與環境分貝，領取離峰通行證享大杯免費升等或指定糕點 85 折。
+              即時掌控門市空位狀況與環境音量，查看插座資訊，領取離峰通行證享大杯免費升等或指定糕點 85 折。
             </p>
             <div class="mt-2.5 text-[11.5px] font-bold text-sbx-green flex items-center gap-0.5 group-hover:translate-x-0.5 transition-transform">
               開啟星空間雷達
@@ -399,7 +396,7 @@
           <div class="mt-2 flex items-center justify-between text-[11px] text-gray-500">
             <span class="flex items-center gap-1 font-medium text-sbx-green">
               <span class="w-2 h-2 rounded-full bg-sbx-bright pulse-dot"></span>
-              Wi-Fi × POS 即時空位估算中
+              Wi-Fi × POS 人流數據估算中
             </span>
             <span>點擊地圖標記定位門市</span>
           </div>
@@ -426,7 +423,6 @@
               <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-sbx-bright"></span>充足</span>
               <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-amber-400"></span>有限</span>
               <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-red-500"></span>客滿</span>
-              <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-sbx-gold"></span>特色</span>
             </div>
             <!-- 動態門市標記點容器 -->
             <div id="radarPinsContainer" class="absolute inset-0"></div>
@@ -438,13 +434,13 @@
           <div class="p-3.5 rounded-2xl bg-gradient-to-r from-sbx-forest to-sbx-green text-white shadow-sm relative overflow-hidden">
             <div class="flex items-center justify-between text-[10px] font-bold text-sbx-lime mb-1">
               <span>Starbucks LBS 推播・週三 16:05</span>
-              <span class="px-2 py-0.5 rounded-full bg-white/15 text-white">限時核銷</span>
+              <span class="px-2 py-0.5 rounded-full bg-white/15 text-white">限時優惠</span>
             </div>
-            <div id="offpeakTitle" class="text-[14px] font-extrabold leading-snug">木柵門市現在空位 64%</div>
+            <div id="offpeakTitle" class="text-[14px] font-extrabold leading-snug">木柵門市現在空位充足</div>
             <p class="text-[11px] text-white/85 mt-1 leading-relaxed">
-              60 分鐘內進店點大杯，享<strong class="text-sbx-lime">免費升等</strong>或<strong class="text-sbx-lime">指定糕點 85 折</strong>。
+              60 分鐘內完成大杯消費，享<strong class="text-sbx-lime">免費升等</strong>或<strong class="text-sbx-lime">指定糕點 85 折</strong>。
             </p>
-            <div id="offpeakMeta" class="text-[10.5px] text-white/75 mt-1">距政大 950m・插座充足・48 分貝安靜辦公</div>
+            <div id="offpeakMeta" class="text-[10.5px] text-white/75 mt-1">距政大 1.1km・插座座位多・48 分貝安靜辦公</div>
             <button id="offpeakClaimBtn" onclick="claimOffpeakPass()" class="mt-2.5 w-full py-2 rounded-xl bg-white text-sbx-forest hover:bg-sbx-light text-[12px] font-extrabold transition-colors">
               一鍵領券並開啟行動預點 →
             </button>
@@ -457,7 +453,6 @@
           <button onclick="setRadarFilter('green')" id="rfilter-green" class="rfilter-pill shrink-0 px-3 py-1.5 rounded-full text-[11px] font-semibold bg-white text-gray-600 border border-sbx-border">空位充足(綠燈)</button>
           <button onclick="setRadarFilter('outlet')" id="rfilter-outlet" class="rfilter-pill shrink-0 px-3 py-1.5 rounded-full text-[11px] font-semibold bg-white text-gray-600 border border-sbx-border">有插座</button>
           <button onclick="setRadarFilter('quiet')" id="rfilter-quiet" class="rfilter-pill shrink-0 px-3 py-1.5 rounded-full text-[11px] font-semibold bg-white text-gray-600 border border-sbx-border">安靜辦公</button>
-          <button onclick="setRadarFilter('reserve')" id="rfilter-reserve" class="rfilter-pill shrink-0 px-3 py-1.5 rounded-full text-[11px] font-semibold bg-white text-gray-600 border border-sbx-border">特色可預約</button>
         </div>
 
         <!-- 門市即時空間卡片列表 -->
@@ -927,7 +922,7 @@
     </nav>
 
     <!-- =========================================================
-         彈窗群：星空間雷達（原理說明／預約座位／回報空位）
+         彈窗群：星空間雷達（原理說明／回報空位）
          ========================================================= -->
     <!-- 免裝感測器原理 Modal -->
     <div id="radarInfoModal" class="hidden absolute inset-0 z-40 bg-black/45 backdrop-blur-[1px] flex items-center justify-center p-5">
@@ -939,53 +934,18 @@
         <div class="space-y-3 text-[12px] text-gray-600 leading-relaxed">
           <div class="flex gap-2.5">
             <span class="w-5 h-5 rounded-full bg-sbx-light text-sbx-green font-bold flex items-center justify-center shrink-0 text-[11px]">1</span>
-            <span><strong class="text-sbx-forest">Wi-Fi 與 POS 估算：</strong>透過門市現有 Wi-Fi 連線數與內用出杯單量，即時推算空間占用率。</span>
+            <span><strong class="text-sbx-forest">Wi-Fi × POS 去識別化人流數據估算：</strong>透過門市現有 Wi-Fi 連線數與內用出杯單量，即時推算空間空位狀況，不蒐集任何個人隱私。</span>
           </div>
           <div class="flex gap-2.5">
             <span class="w-5 h-5 rounded-full bg-sbx-light text-sbx-green font-bold flex items-center justify-center shrink-0 text-[11px]">2</span>
-            <span><strong class="text-sbx-forest">進店回報賺星星：</strong>顧客現場一鍵回報空位校準數據，立即獲贈 1 顆星禮程星星。</span>
+            <span><strong class="text-sbx-forest">顧客回報空位校準贈 1 顆星：</strong>現場一鍵回報空位狀態協助校準，立即獲贈 1 顆星禮程星星。</span>
           </div>
           <div class="flex gap-2.5">
             <span class="w-5 h-5 rounded-full bg-sbx-light text-sbx-green font-bold flex items-center justify-center shrink-0 text-[11px]">3</span>
-            <span><strong class="text-sbx-forest">數據全面去識別化：</strong>僅統計匿名人流密度，不蒐集任何個人隱私資料。</span>
+            <span><strong class="text-sbx-forest">離峰座位通行證優惠：</strong>於門市空位充足的離峰時段領券，60 分鐘內完成大杯消費享免費升等或指定糕點 85 折。</span>
           </div>
         </div>
         <button onclick="closeModal('radarInfoModal')" class="mt-5 w-full py-2.5 rounded-full bg-sbx-forest text-white text-[13px] font-bold">我知道了</button>
-      </div>
-    </div>
-
-    <!-- 預約座位 Bottom Sheet -->
-    <div id="reserveModal" class="hidden absolute inset-0 z-40 bg-black/45 backdrop-blur-[1px] flex items-end">
-      <div class="w-full bg-white rounded-t-3xl p-5 animate-slide-up shadow-2xl">
-        <div class="w-10 h-1 bg-gray-300 rounded-full mx-auto mb-3"></div>
-        <div class="flex items-center justify-between mb-3">
-          <h3 id="reserveModalTitle" class="text-[16px] font-extrabold text-sbx-forest">預約座位・木柵門市</h3>
-          <button onclick="closeModal('reserveModal')" class="p-1 text-gray-400 hover:text-gray-700">✕</button>
-        </div>
-        <div id="reserveRuleBox" class="p-2.5 rounded-xl bg-sbx-goldBg border border-sbx-gold/30 text-[11px] text-sbx-goldDark mb-3">
-          一般門市免低消・保留座位 15 分鐘
-        </div>
-        <div class="space-y-3 text-[12px]">
-          <div>
-            <label class="block font-bold text-sbx-forest mb-1">座位偏好</label>
-            <select id="reserveSeatType" class="w-full p-2.5 rounded-xl bg-sbx-bg border border-sbx-border font-semibold text-sbx-forest">
-              <option>靠窗插座獨享席</option>
-              <option>安靜辦公長桌</option>
-              <option>一般舒適座位</option>
-            </select>
-          </div>
-          <div>
-            <label class="block font-bold text-sbx-forest mb-1">預計到店時段</label>
-            <select id="reserveTimeSlot" class="w-full p-2.5 rounded-xl bg-sbx-bg border border-sbx-border font-semibold text-sbx-forest">
-              <option>15 分鐘內到店</option>
-              <option>30 分鐘後到店</option>
-              <option>16:00 離峰時段</option>
-            </select>
-          </div>
-        </div>
-        <button onclick="confirmSeatReserve()" class="mt-4 w-full py-3.5 rounded-full bg-sbx-bright hover:bg-sbx-green text-white text-[13.5px] font-bold shadow-md">
-          確認預約座位並領取保留碼
-        </button>
       </div>
     </div>
 
@@ -999,20 +959,20 @@
         </div>
         <p class="text-[11.5px] text-gray-500 mb-3">協助校準即時空位資訊，送出立即贈送 1 顆星禮程星星！</p>
         <div class="grid grid-cols-3 gap-2.5">
-          <button onclick="submitSeatReport('green', 70)" class="p-3 rounded-2xl bg-sbx-tint border border-sbx-green/30 hover:border-sbx-green text-center">
+          <button onclick="submitSeatReport('green')" class="p-3 rounded-2xl bg-sbx-tint border border-sbx-green/30 hover:border-sbx-green text-center">
             <span class="inline-block w-3 h-3 rounded-full bg-sbx-bright mb-1"></span>
             <div class="text-[12px] font-bold text-sbx-forest">空位充足</div>
-            <div class="text-[10px] text-gray-500">約 70% 空位</div>
+            <div class="text-[10px] text-gray-500">多數座位空閒</div>
           </button>
-          <button onclick="submitSeatReport('yellow', 35)" class="p-3 rounded-2xl bg-amber-50 border border-amber-200 hover:border-amber-500 text-center">
+          <button onclick="submitSeatReport('yellow')" class="p-3 rounded-2xl bg-amber-50 border border-amber-200 hover:border-amber-500 text-center">
             <span class="inline-block w-3 h-3 rounded-full bg-amber-400 mb-1"></span>
             <div class="text-[12px] font-bold text-sbx-forest">座位有限</div>
-            <div class="text-[10px] text-gray-500">約 35% 空位</div>
+            <div class="text-[10px] text-gray-500">部分座位可用</div>
           </button>
-          <button onclick="submitSeatReport('red', 10)" class="p-3 rounded-2xl bg-red-50 border border-red-200 hover:border-red-500 text-center">
+          <button onclick="submitSeatReport('red')" class="p-3 rounded-2xl bg-red-50 border border-red-200 hover:border-red-500 text-center">
             <span class="inline-block w-3 h-3 rounded-full bg-red-500 mb-1"></span>
             <div class="text-[12px] font-bold text-sbx-forest">接近客滿</div>
-            <div class="text-[10px] text-gray-500">約 10% 空位</div>
+            <div class="text-[10px] text-gray-500">僅剩零星座位</div>
           </button>
         </div>
       </div>
@@ -1343,61 +1303,54 @@
     let currentRadarArea = 'muzha';
     let currentRadarFilter = 'all';
     let highlightedStoreId = null;
-    let activeReserveStore = null;
     let activeReportStore = null;
 
     const radarData = {
       muzha: {
-        offpeakTitle: '木柵門市現在空位 64%',
-        offpeakMeta: '距政大 950m・插座充足・48 分貝安靜辦公',
+        offpeakTitle: '木柵門市現在空位充足',
+        offpeakMeta: '距政大 1.1km・插座座位多・48 分貝安靜辦公',
         stores: [
           {
-            id: 'r1', name: '政大門市', status: 'red', statusText: '接近客滿', vacancy: 10,
-            dist: '距政大 50m', outlet: '插座座位少 (20%)', hasOutlet: false,
-            db: '68 dB 聊天聚會', isQuiet: false, rule: '一般門市免低消', isReserve: false,
-            tip: '建議改往木柵門市', x: '26%', y: '56%'
+            id: 'r1', name: '政大門市', status: 'red', statusText: '接近客滿',
+            dist: '距政大 50m', outlet: '插座座位少', hasOutlet: false,
+            db: '68 dB 聊天聚會', isQuiet: false, rule: '一般門市免低消',
+            tip: '建議改往木柵門市', tipTarget: 'r2', x: '28%', y: '58%'
           },
           {
-            id: 'r2', name: '木柵門市', status: 'green', statusText: '空位充足', vacancy: 64,
-            dist: '距政大 1.1km', outlet: '插座座位多 (85%)', hasOutlet: true,
-            db: '48 dB 安靜辦公', isQuiet: true, rule: '含離峰座位通行證', isReserve: false,
-            hasPass: true, x: '58%', y: '34%'
+            id: 'r2', name: '木柵門市', status: 'green', statusText: '空位充足',
+            dist: '距政大 1.1km', outlet: '插座座位多', hasOutlet: true,
+            db: '48 dB 安靜辦公', isQuiet: true, rule: '含離峰座位通行證',
+            hasPass: true, x: '56%', y: '34%'
           },
           {
-            id: 'r3', name: '木新門市', status: 'yellow', statusText: '座位有限', vacancy: 35,
+            id: 'r3', name: '木新門市', status: 'yellow', statusText: '座位有限',
             dist: '距政大 1.9km', outlet: '尚無插座資訊', hasOutlet: false,
-            db: '58 dB 輕聲交流', isQuiet: false, rule: '一般門市免低消', isReserve: false,
-            x: '80%', y: '66%'
-          },
-          {
-            id: 'r4', name: '台北天玉特色門市', status: 'gold', statusText: '空位充足', vacancy: 52,
-            dist: '特色預約示範', outlet: '插座充足 (60%)', hasOutlet: true,
-            db: '50 dB 典雅空間', isQuiet: true, rule: '低消任一飲品・提供預約席', isReserve: true,
-            x: '74%', y: '22%'
+            db: '58 dB 輕聲交流', isQuiet: false, rule: '一般門市免低消',
+            x: '78%', y: '64%'
           }
         ]
       },
       neihu: {
-        offpeakTitle: '瑞光門市現在空位 68%',
-        offpeakMeta: '距內科陽光大樓 260m・插座 90%・46 分貝安靜辦公',
+        offpeakTitle: '西湖門市現在空位充足',
+        offpeakMeta: '距內科陽光大樓 120m・插座座位多・50 分貝安靜辦公',
         stores: [
           {
-            id: 'rn1', name: '西湖門市', status: 'yellow', statusText: '座位有限', vacancy: 38,
-            dist: '距陽光大樓 120m', outlet: '插座充足 (70%)', hasOutlet: true,
-            db: '56 dB 輕聲辦公', isQuiet: false, rule: '一般門市免低消', isReserve: false,
-            x: '32%', y: '48%'
+            id: 'rn1', name: '西湖門市', status: 'green', statusText: '空位充足',
+            dist: '距陽光大樓 120m', outlet: '插座座位多', hasOutlet: true,
+            db: '50 dB 安靜辦公', isQuiet: true, rule: '含離峰座位通行證',
+            hasPass: true, x: '34%', y: '46%'
           },
           {
-            id: 'rn2', name: '瑞光門市', status: 'green', statusText: '空位充足', vacancy: 68,
-            dist: '距陽光大樓 260m', outlet: '插座極多 (90%)', hasOutlet: true,
-            db: '46 dB 安靜辦公', isQuiet: true, rule: '含離峰座位通行證', isReserve: false,
-            hasPass: true, x: '62%', y: '30%'
+            id: 'rn2', name: '瑞光門市', status: 'yellow', statusText: '座位有限',
+            dist: '距陽光大樓 260m', outlet: '插座座位少', hasOutlet: false,
+            db: '56 dB 輕聲交流', isQuiet: false, rule: '一般門市免低消',
+            x: '62%', y: '32%'
           },
           {
-            id: 'rn3', name: '內湖民權特色門市', status: 'gold', statusText: '空位充足', vacancy: 55,
-            dist: '距陽光大樓 650m', outlet: '插座充足 (75%)', hasOutlet: true,
-            db: '49 dB 典雅辦公', isQuiet: true, rule: '低消一杯飲品・可預約', isReserve: true,
-            x: '78%', y: '62%'
+            id: 'rn3', name: '港墘門市', status: 'red', statusText: '接近客滿',
+            dist: '距陽光大樓 480m', outlet: '尚無插座資訊', hasOutlet: false,
+            db: '66 dB 聊天聚會', isQuiet: false, rule: '一般門市免低消',
+            tip: '建議改往西湖門市', tipTarget: 'rn1', x: '78%', y: '62%'
           }
         ]
       }
@@ -1430,23 +1383,22 @@
       const pinsContainer = document.getElementById('radarPinsContainer');
       const listContainer = document.getElementById('radarStoreList');
 
-      // 渲染地圖脈衝標記
+      // 渲染地圖脈衝標記（不顯示任何％數）
       pinsContainer.innerHTML = stores.map(st => {
-        const pinColor = st.status === 'red' ? 'bg-red-500' : st.status === 'yellow' ? 'bg-amber-400' : st.status === 'gold' ? 'bg-sbx-gold' : 'bg-sbx-bright';
+        const pinColor = st.status === 'red' ? 'bg-red-500' : st.status === 'yellow' ? 'bg-amber-400' : 'bg-sbx-bright';
         const isHi = highlightedStoreId === st.id;
         return `
           <button onclick="focusRadarStore('${st.id}')" style="left:${st.x};top:${st.y}" class="absolute -translate-x-1/2 -translate-y-1/2 flex flex-col items-center group">
-            <span class="px-2 py-0.5 rounded-full text-[9.5px] font-extrabold shadow-sm whitespace-nowrap mb-1 ${isHi ? 'bg-sbx-forest text-white scale-105' : 'bg-white/95 text-sbx-forest border border-sbx-border'} transition-all">${st.name} ${st.vacancy}%</span>
+            <span class="px-2 py-0.5 rounded-full text-[9.5px] font-extrabold shadow-sm whitespace-nowrap mb-1 ${isHi ? 'bg-sbx-forest text-white scale-105' : 'bg-white/95 text-sbx-forest border border-sbx-border'} transition-all">${st.name}</span>
             <span class="w-3.5 h-3.5 rounded-full ${pinColor} ring-4 ring-white shadow-md pulse-dot"></span>
           </button>`;
       }).join('');
 
       // 篩選門市列表
       const filtered = stores.filter(st => {
-        if (currentRadarFilter === 'green') return st.status === 'green' || st.status === 'gold';
+        if (currentRadarFilter === 'green') return st.status === 'green';
         if (currentRadarFilter === 'outlet') return st.hasOutlet;
         if (currentRadarFilter === 'quiet') return st.isQuiet;
-        if (currentRadarFilter === 'reserve') return st.isReserve;
         return true;
       });
 
@@ -1466,31 +1418,29 @@
                 <div class="flex items-center gap-1.5 flex-wrap">
                   <h3 class="text-[15px] font-extrabold text-sbx-forest">${st.name}</h3>
                   ${st.hasPass ? '<span class="px-1.5 py-0.5 rounded-md bg-sbx-goldBg text-sbx-goldDark text-[9.5px] font-bold">離峰通行證</span>' : ''}
-                  ${st.isReserve ? '<span class="px-1.5 py-0.5 rounded-md bg-sbx-gold text-white text-[9.5px] font-bold">特色預約</span>' : ''}
                 </div>
                 <div class="text-[11px] text-gray-500 mt-0.5">${st.dist}</div>
               </div>
               <span class="shrink-0 inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold border ${badgeStyle}">
                 <span class="w-2 h-2 rounded-full ${dotColor}"></span>
-                ${st.statusText} ${st.vacancy}%
+                ${st.statusText}
               </span>
             </div>
 
-            <!-- 四大即時指標網格 -->
+            <!-- 即時指標網格（無％數） -->
             <div class="mt-2.5 grid grid-cols-2 gap-1.5 text-[11px] text-gray-600">
               <div class="px-2.5 py-1.5 rounded-xl bg-sbx-bg">🔌 ${st.outlet}</div>
               <div class="px-2.5 py-1.5 rounded-xl bg-sbx-bg">🔊 ${st.db}</div>
             </div>
             <div class="mt-1.5 text-[11px] text-gray-500 flex items-center justify-between">
               <span>📋 ${st.rule}</span>
-              ${st.tip ? `<span class="text-red-600 font-bold">${st.tip}</span>` : ''}
+              ${st.tip ? `<button onclick="focusRadarStore('${st.tipTarget}')" class="text-red-600 font-bold hover:underline">${st.tip}</button>` : ''}
             </div>
 
-            <!-- 三個真實互動按鈕 -->
-            <div class="mt-3 pt-2.5 border-t border-gray-100 grid grid-cols-3 gap-2 text-[11.5px] font-bold">
-              <button onclick="showToast('導航至 ${st.name}：預估步行約 4–8 分鐘')" class="py-1.5 rounded-xl bg-sbx-bg text-sbx-forest hover:bg-sbx-light transition-colors">導航</button>
-              <button onclick="openReserveModal('${st.id}')" class="py-1.5 rounded-xl bg-sbx-bright text-white hover:bg-sbx-green transition-colors">預約座位</button>
-              <button onclick="openReportSeatModal('${st.id}')" class="py-1.5 rounded-xl bg-sbx-goldBg text-sbx-goldDark border border-sbx-gold/40 hover:bg-sbx-gold/20 transition-colors">回報 +1★</button>
+            <!-- 2 顆等寬按鈕：導航與回報 +1★ -->
+            <div class="mt-3 pt-2.5 border-t border-gray-100 grid grid-cols-2 gap-2.5 text-[11.5px] font-bold">
+              <button onclick="showToast('導航至 ${st.name}：預估步行約 4–8 分鐘')" class="py-2 rounded-xl bg-sbx-bg text-sbx-forest hover:bg-sbx-light transition-colors">導航</button>
+              <button onclick="openReportSeatModal('${st.id}')" class="py-2 rounded-xl bg-sbx-goldBg text-sbx-goldDark border border-sbx-gold/40 hover:bg-sbx-gold/20 transition-colors">回報 +1★</button>
             </div>
           </div>`;
       }).join('');
@@ -1515,23 +1465,6 @@
 
     function openRadarInfoModal() { document.getElementById('radarInfoModal').classList.remove('hidden'); }
 
-    function openReserveModal(storeId) {
-      const st = radarData[currentRadarArea].stores.find(s => s.id === storeId);
-      if (!st) return;
-      activeReserveStore = st;
-      document.getElementById('reserveModalTitle').textContent = `預約座位・${st.name}`;
-      document.getElementById('reserveRuleBox').textContent = `${st.rule}・預約席為您保留 15 分鐘`;
-      document.getElementById('reserveModal').classList.remove('hidden');
-    }
-
-    function confirmSeatReserve() {
-      if (!activeReserveStore) return;
-      const seat = document.getElementById('reserveSeatType').value;
-      const time = document.getElementById('reserveTimeSlot').value;
-      closeModal('reserveModal');
-      showToast(`已預約 ${activeReserveStore.name}「${seat}」（${time}），保留碼 S-204！`);
-    }
-
     function openReportSeatModal(storeId) {
       const st = radarData[currentRadarArea].stores.find(s => s.id === storeId);
       if (!st) return;
@@ -1540,10 +1473,9 @@
       document.getElementById('reportSeatModal').classList.remove('hidden');
     }
 
-    function submitSeatReport(status, vacancy) {
+    function submitSeatReport(status) {
       if (!activeReportStore) return;
       activeReportStore.status = status;
-      activeReportStore.vacancy = vacancy;
       activeReportStore.statusText = status === 'green' ? '空位充足' : status === 'yellow' ? '座位有限' : '接近客滿';
       closeModal('reportSeatModal');
       renderRadar();
